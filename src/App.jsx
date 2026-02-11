@@ -87,7 +87,7 @@ function App() {
         </div>
         </div>
       </section>
-      <section className="py-10 md:py-16 w-full bg-neutral-50">
+      <section className="py-8 md:py-16 w-full bg-neutral-50">
         <div className="max-w-screen-2xl mx-auto px-10">
           <h2 className="text-xl md:text-2xl xl:text-3xl mb-4 xl:mb-5 font-semibold text-center">Blogs</h2>
           <div>
