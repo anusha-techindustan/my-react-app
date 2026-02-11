@@ -4,7 +4,7 @@ function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <body className="text-black font-medium bg-white w-full">
+    <body className="w-full text-black font-medium bg-white">
       <section className="w-full py-10 md:py-16">
         <div className="max-w-screen-xl mx-auto px-8">
           <h1 className="text-2xl md:text-3xl xl:text-4xl mb-4 xl:mb-5 font-semibold text-center">Our Story</h1>
