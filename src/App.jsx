@@ -79,9 +79,9 @@ function App() {
                 <p className='text-base font-normal mb-3  '>Nathan Myhrvold: Tech’s Renaissance Man</p>
               </li>
               <li className='py-4 px-8 w-full hover:bg-red-800'>
-                <h3 className='text-lg font-bold'>WorkLife with Adam Grant</h3>
+                <h3 className='text-lg font-bold'>WorkLife with Adam Grant</h3> 
                 <p className='text-base font-normal mb-3  '>The art of invention with Nathan Myhrvold</p>
-              </li>
+              </li> 
               <li className='py-4 px-8 w-full hover:bg-red-800'>
                 <h3 className='text-lg font-bold'>Galerie</h3>
                 <p className='text-base font-normal mb-3  '>The Collectors: Nathan Myhrvold</p>
